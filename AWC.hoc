@@ -1,0 +1,65 @@
+
+create AWCsoma
+
+AWCsoma{
+
+Ra=100
+
+L = 8.7071
+diam = 8.7071
+nseg = 1
+vol=31.16e-12
+surf=238.18e-8
+
+cm=(3.1*1e-6)/(PI*(L*1e-4)^2)
+bb=1
+
+insert egl19
+insert cca1
+insert unc2
+insert caodmy
+insert cng
+
+insert shl1
+insert shk1
+insert egl2
+insert kvs1
+insert kqt3
+insert irk
+
+insert slo1egl19
+insert slo2egl19
+insert slo1unc2
+insert slo2unc2
+insert kcnl
+
+insert nca
+insert leakAWC
+
+gbar_egl19=bb*(1.55*1e-9)/(PI*(L*1e-4)^2)
+gbar_cca1=bb*(0.7*1e-9)/(PI*(L*1e-4)^2)
+gbar_unc2=bb*(1*1e-9)/(PI*(L*1e-4)^2)
+gbar_cng=bb*(2e-8)/(PI*(L*1e-4)^2)
+
+gbar_shl1or=bb*(2.9*1e-9)/(PI*(L*1e-4)^2)
+gbar_kvs1=bb*(0.8*1e-9)/(PI*(L*1e-4)^2)
+gbar_shk1=bb*(0.1*1e-9)/(PI*(L*1e-4)^2)
+gbar_egl2=bb*(0.85*1e-9)/(PI*(L*1e-4)^2)
+gbar_kqt3=bb*(0.55*1e-9)/(PI*(L*1e-4)^2)
+gbar_irk=bb*(0.65*1e-9)/(PI*(L*1e-4)^2)
+
+gbar_slo1egl19=bb*(0.11*1e-9)/(PI*(L*1e-4)^2)
+gbar_slo2egl19=bb*(0.1*1e-9)/(PI*(L*1e-4)^2)
+gbar_slo1unc2=bb*(0.11*1e-9)/(PI*(L*1e-4)^2)
+gbar_slo2unc2=bb*(0.1*1e-9)/(PI*(L*1e-4)^2)
+gbar_kcnl=bb*(0.06*1e-9)/(PI*(L*1e-4)^2)
+
+gbar_nca=bb*(0.055*1e-9)/(PI*(L*1e-4)^2)
+gbar_leakAWC=bb*(0.27*1e-9)/(PI*(L*1e-4)^2)
+
+eca=60
+ek=-80
+
+n1_cng = 1.46
+
+}

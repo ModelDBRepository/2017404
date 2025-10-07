@@ -1,0 +1,40 @@
+load_file("nrngui.hoc")
+load_file("AWC.hoc")
+
+
+access AWCsoma
+AWCsoma{
+conc1_caodmy = 0
+conc2_caodmy = 98.1e-3
+del_caodmy = 80000
+dur_caodmy = 100000
+}
+
+
+objref gv
+gv = new Graph()
+addplot(gv,1)
+gv.size(0,200000,-70,-10)
+gv.addvar("AWCsoma.v(0.5)",1,2)
+
+objref gv3
+gv3 = new Graph()
+addplot(gv3,1)
+gv3.size(0,200000,0,1,1,2)
+gv3.addvar("AWCsoma.ao_caodmy(0.5)",1,2)
+
+
+objref gv4
+gv4 = new Graph()
+addplot(gv4,1)
+gv4.size(0,200000,3e-5, 23e-5)
+gv4.addvar("AWCsoma.mycai(0.5)",1,2)
+
+dt = 0.1
+tstart = 0
+tstop = 120e3
+
+
+v_init=-70
+init()
+run()
